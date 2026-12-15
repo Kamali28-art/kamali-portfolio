@@ -407,26 +407,26 @@ uiuxElements.forEach((element) => {
 
 // UI UX IMAGE PREVIEW
 
-const uiuxLightbox = document.getElementById('uiuxLightbox');
-const uiuxPreview = document.getElementById('uiuxPreview');
-const uiuxClose = document.getElementById('uiuxClose');
+// const uiuxLightbox = document.getElementById('uiuxLightbox');
+// const uiuxPreview = document.getElementById('uiuxPreview');
+// const uiuxClose = document.getElementById('uiuxClose');
 
-document.querySelectorAll('.uiux-image img').forEach((img) => {
-    img.addEventListener('click', () => {
-        uiuxPreview.src = img.src;
-        uiuxLightbox.classList.add('active');
-    });
-});
+// document.querySelectorAll('.uiux-image img').forEach((img) => {
+//     img.addEventListener('click', () => {
+//         uiuxPreview.src = img.src;
+//         uiuxLightbox.classList.add('active');
+//     });
+// });
 
-uiuxClose.addEventListener('click', () => {
-    uiuxLightbox.classList.remove('active');
-});
+// uiuxClose.addEventListener('click', () => {
+//     uiuxLightbox.classList.remove('active');
+// });
 
-uiuxLightbox.addEventListener('click', (event) => {
-    if (event.target === uiuxLightbox) {
-        uiuxLightbox.classList.remove('active');
-    }
-});
+// uiuxLightbox.addEventListener('click', (event) => {
+//     if (event.target === uiuxLightbox) {
+//         uiuxLightbox.classList.remove('active');
+//     }
+// });
 
 
 
