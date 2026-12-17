@@ -174,6 +174,17 @@ if (skillsSection) {
 }
 
 
+// certificateCard
+
+const certificateCard = document.querySelector(".certificate-card");
+
+if (certificateCard) {
+    certificateCard.addEventListener("click", () => {
+        if (window.matchMedia("(hover: none)").matches) {
+            certificateCard.classList.toggle("is-flipped");
+        }
+    });
+}
 
 
 
@@ -287,6 +298,9 @@ brandingLightbox.addEventListener('click', (event) => {
         brandingLightbox.classList.remove('active');
     }
 });
+
+
+
 
 
 

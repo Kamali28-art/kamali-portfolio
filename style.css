@@ -103,7 +103,7 @@ a {
 
 /* CUSTOM CURSOR */
 
-.custom-cursor {
+/* .custom-cursor {
     position: fixed;
     top: 0;
     left: 0;
@@ -116,9 +116,9 @@ a {
     text-shadow: 0 0 8px rgba(255,135,61,.9),
                  0 0 20px rgba(255,135,61,.6);
     display: none;
-}
+} */
 
-@media(min-width:801px) and (pointer:fine) {
+/* @media(min-width:801px) and (pointer:fine) {
     .custom-cursor {
         display: block;
     }
@@ -126,7 +126,7 @@ a {
     body,a,button {
         cursor: none;
     }
-}
+} */
 
 
 /* HOME BACKGROUND ANIMATION */
@@ -1033,6 +1033,198 @@ a {
 
 
 
+
+/* CERTIFICATES SECTION */
+
+.certificates-section {
+    padding: 110px 8%;
+    background: #17110e;
+    overflow: hidden;
+}
+
+.certificates-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Heading */
+
+.certificates-heading {
+    margin-bottom: 65px;
+}
+
+.section-label {
+    color: #ff873d;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+.certificates-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    color: #f8e9d6;
+    line-height: 1.2;
+}
+
+.certificates-heading h2 span {
+    color: #ff873d;
+    font-style: italic;
+}
+
+.heading-description {
+    color: #b9a99d;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Main Layout */
+
+.certificate-content {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 75px;
+}
+
+/* Certificate Image */
+
+.certificate-card {
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 1024 / 1448;
+    perspective: 1400px;
+    cursor: pointer;
+    filter: drop-shadow(0 0 0 rgba(255, 135, 61, 0));
+    transition: filter 0.5s ease;
+}
+
+.certificate-card:hover {
+    filter: drop-shadow(0 0 18px rgba(255, 135, 61, 0.45));
+}
+
+.certificate-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 1s cubic-bezier(.2,.7,.2,1);
+}
+
+.certificate-card:hover .certificate-inner,
+.certificate-card.is-flipped .certificate-inner {
+    transform: rotateY(180deg);
+}
+
+.certificate-front,
+.certificate-back {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.certificate-front img,
+.certificate-back img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.certificate-back {
+    transform: rotateY(180deg);
+}
+
+/* Information */
+
+.certificate-info {
+    color: #f8e9d6;
+    animation: certificateReveal 1s ease both;
+}
+
+.certificate-tag {
+    display: inline-block;
+    color: #ff873d;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.certificate-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.institute-name {
+    color: #ff873d;
+    font-size: 27px;
+}
+
+.certificate-line {
+    width: 75px;
+    height: 3px;
+    background: #ff873d;
+    margin: 28px 0;
+}
+
+.certificate-detail {
+    margin-bottom: 28px;
+}
+
+.certificate-detail span {
+    color: #ff873d;
+    font-size: 22px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.certificate-detail p {
+    color: #b9a99d;
+    font-size: 24px;
+    line-height: 1.9;
+    margin-top: 10px;
+}
+
+@keyframes certificateReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .certificates-section {
+        padding: 80px 6%;
+    }
+
+    .certificate-content {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .certificate-card {
+        max-width: 430px;
+        margin: auto;
+    }
+
+    .certificate-info h3 {
+        font-size: 32px;
+    }
+}
+
+
+
 /* LOGO SHOWCASE */
 
 
@@ -1494,6 +1686,7 @@ a {
         padding: 65px 5%;
     }
 }
+
 
 
 
@@ -2041,7 +2234,7 @@ a {
 
 .experience-showcase {
     position: relative;
-    padding: 110px 7%;
+    padding: 75px 7% 45px;
     overflow: hidden;
     background:
         radial-gradient(circle at 10% 15%, rgba(255,135,61,.13), transparent 32%),
@@ -2260,6 +2453,8 @@ a {
         justify-self: start;
     }
 }
+
+
 
 
 
