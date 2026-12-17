@@ -1037,7 +1037,7 @@ a {
 /* CERTIFICATES SECTION */
 
 .certificates-section {
-    padding: 110px 8%;
+    padding: 65px 8% 80px;
     background: #17110e;
     overflow: hidden;
 }
@@ -1050,7 +1050,7 @@ a {
 /* Heading */
 
 .certificates-heading {
-    margin-bottom: 65px;
+    margin-bottom: 40px;
 }
 
 .section-label {
